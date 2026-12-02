@@ -1141,17 +1141,30 @@ QUESTIONS_BIBLIO_1 = [
     },
     {
         "theme": "Biblio Part 1",
-        "titre": "Ullman, Automates & Lightstone",
-        "question": "Qui sont ces 3 personnalités (de gauche à droite sur la slide) ?",
-        "reponses": [
-            "1. J.D. Ullman — 2. C.J. Date — 3. Fred Brooks",
-            "1. C.J. Date — 2. Fred Brooks — 3. J.D. Ullman",
-            "1. Fred Brooks — 2. J.D. Ullman — 3. C.J. Date",
-            "1. Erich Gamma — 2. Alan Kay — 3. Bob Metcalfe"
-        ],
-        "bonne": "1. J.D. Ullman — 2. C.J. Date — 3. Fred Brooks",
-        "explication": "Ullman (gauche), C.J. Date (milieu), Fred Brooks (droite).",
-        "pdf": PDF_B1, "page": 16
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Jeffrey D. Ullman", "C.J. Date", "Fred Brooks", "Erich Gamma"],
+        "bonne": "Jeffrey D. Ullman",
+        "explication": "Auteur de 'Database Systems: The Complete Book', du 'Cinderella Book' et du 'Dragon Book'.",
+        "pdf": PDF_B1, "page": 16, "crop": (0.0, 0.0, 1.0, 0.34)
+    },
+    {
+        "theme": "Biblio Part 1",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["C.J. Date", "Jeffrey D. Ullman", "Fred Brooks", "Sam Lightstone"],
+        "bonne": "C.J. Date",
+        "explication": "Auteur de 'An Introduction to Database Systems'.",
+        "pdf": PDF_B1, "page": 16, "crop": (0.0, 0.33, 1.0, 0.67)
+    },
+    {
+        "theme": "Biblio Part 1",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Frederick P. Brooks, Jr.", "C.J. Date", "Jeffrey D. Ullman", "Alan Kay"],
+        "bonne": "Frederick P. Brooks, Jr.",
+        "explication": "Auteur de 'The Mythical Man-Month' (MMM) et 'No Silver Bullet'.",
+        "pdf": PDF_B1, "page": 16, "crop": (0.0, 0.66, 1.0, 1.0)
     },
     {
         "theme": "Biblio Part 1",
@@ -1180,17 +1193,26 @@ QUESTIONS_BIBLIO_1 = [
     # ==========================================
     {
         "theme": "Biblio Part 1",
-        "titre": "GoF, Design Patterns & Interfaces",
-        "question": "Qui voit-on sur cette slide (portrait seul et photo de groupe) ?",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Erich Gamma", "Ralph Johnson", "Richard Helm", "John Vlissides"],
+        "bonne": "Erich Gamma",
+        "explication": "Membre du Gang of Four (GoF) et co-créateur de JUnit.",
+        "pdf": PDF_B1, "page": 17, "crop": (0.0, 0.0, 1.0, 0.45)
+    },
+    {
+        "theme": "Biblio Part 1",
+        "titre": "Portraits",
+        "question": "Qui est ce groupe de 4 personnes ?",
         "reponses": [
-            "Erich Gamma et le Gang of Four (GoF : Gamma, Helm, Johnson, Vlissides)",
-            "Steve Jobs et l'équipe NeXT",
-            "Alan Kay et l'équipe Smalltalk",
-            "Les créateurs d'UML"
+            "Le Gang of Four (GoF : Gamma, Helm, Johnson, Vlissides)",
+            "Les créateurs d'UML",
+            "L'équipe du Xerox PARC",
+            "Les créateurs de Unix"
         ],
-        "bonne": "Erich Gamma et le Gang of Four (GoF : Gamma, Helm, Johnson, Vlissides)",
-        "explication": "Les 4 auteurs du livre 'Design Patterns' (OOPSLA 1994).",
-        "pdf": PDF_B1, "page": 17
+        "bonne": "Le Gang of Four (GoF : Gamma, Helm, Johnson, Vlissides)",
+        "explication": "Auteurs de 'Design Patterns: Elements of Reusable Object-Oriented Software' (1994).",
+        "pdf": PDF_B1, "page": 17, "crop": (0.0, 0.45, 1.0, 1.0)
     },
     {
         "theme": "Biblio Part 1",
@@ -1451,29 +1473,29 @@ QUESTIONS_BIBLIO_2 = [
     {
         "theme": "Biblio Part 2",
         "titre": "Portraits",
-        "question": "Qui est la 1ère personnalité (en haut / à gauche) ?",
+        "question": "Qui est-ce ?",
         "reponses": ["Martin Fowler", "Olivier Sibony", "Yann Le Cun", "Ward Cunningham"],
         "bonne": "Martin Fowler",
         "explication": "Auteur de 'UML Distilled', 'Refactoring', 'Analysis Patterns' et 'NoSQL Distilled'.",
-        "pdf": PDF_B2, "page": 1
+        "pdf": PDF_B2, "page": 1, "crop": (0.0, 0.0, 1.0, 0.34)
     },
     {
         "theme": "Biblio Part 2",
         "titre": "Portraits",
-        "question": "Qui est la 2e personnalité (au milieu) ?",
+        "question": "Qui est-ce ?",
         "reponses": ["Olivier Sibony", "Martin Fowler", "Yann Le Cun", "Alistair Cockburn"],
         "bonne": "Olivier Sibony",
         "explication": "Auteur de 'Vous allez commettre une terrible erreur !' sur les biais cognitifs dans la décision.",
-        "pdf": PDF_B2, "page": 1
+        "pdf": PDF_B2, "page": 1, "crop": (0.0, 0.33, 1.0, 0.67)
     },
     {
         "theme": "Biblio Part 2",
         "titre": "Portraits",
-        "question": "Qui est la 3e personnalité (en bas / à droite) ?",
+        "question": "Qui est-ce ?",
         "reponses": ["Yann Le Cun", "Jordan Ellenberg", "Darrell Huff", "Ivar Jacobson"],
         "bonne": "Yann Le Cun",
         "explication": "Prix Turing 2018, inventeur des CNN et auteur de 'Quand la machine apprend'.",
-        "pdf": PDF_B2, "page": 1
+        "pdf": PDF_B2, "page": 1, "crop": (0.0, 0.66, 1.0, 1.0)
     },
 
     # ==========================================
@@ -2064,30 +2086,56 @@ QUESTIONS_BIBLIO_3 = [
     {
         "theme": "Biblio Part 3",
         "titre": "Portraits",
-        "question": "Qui sont ces 3 personnalités (1, 2, 3) ?",
-        "reponses": [
-            "1. Clemens Szyperski — 2. Andrew S. Tanenbaum (AST) — 3. Scott Meyers",
-            "1. Robert C. Martin — 2. Donald Norman — 3. Eric S. Raymond",
-            "1. Grady Booch — 2. Bruce Eckel — 3. Philippe Desfray",
-            "1. Maurice Bach — 2. Kent Beck — 3. Barry Boehm"
-        ],
-        "bonne": "1. Clemens Szyperski — 2. Andrew S. Tanenbaum (AST) — 3. Scott Meyers",
-        "explication": "Szyperski (Component Software), AST (MOS/MINIX), Scott Meyers (Effective C++).",
-        "pdf": PDF_B3, "page": 2
+        "question": "Qui est-ce ?",
+        "reponses": ["Clemens Szyperski", "Andrew S. Tanenbaum", "Scott Meyers", "Robert C. Martin"],
+        "bonne": "Clemens Szyperski",
+        "explication": "Auteur de 'Component Software: Beyond Object-Oriented Programming'.",
+        "pdf": PDF_B3, "page": 2, "crop": (0.0, 0.0, 1.0, 0.34)
     },
     {
         "theme": "Biblio Part 3",
         "titre": "Portraits",
-        "question": "Qui sont ces 3 personnalités (1, 2, 3) ?",
-        "reponses": [
-            "1. Robert C. Martin (Uncle Bob) — 2. Donald A. Norman — 3. Eric S. Raymond (ESR)",
-            "1. Clemens Szyperski — 2. Andrew S. Tanenbaum — 3. Scott Meyers",
-            "1. Grady Booch — 2. Ivar Jacobson — 3. James Rumbaugh",
-            "1. Martin Fowler — 2. Ward Cunningham — 3. Kent Beck"
-        ],
-        "bonne": "1. Robert C. Martin (Uncle Bob) — 2. Donald A. Norman — 3. Eric S. Raymond (ESR)",
-        "explication": "Uncle Bob (SOLID), Don Norman (Design of Everyday Things), ESR (The Cathedral and the Bazaar).",
-        "pdf": PDF_B3, "page": 14
+        "question": "Qui est-ce ?",
+        "reponses": ["Andrew S. Tanenbaum (AST)", "Clemens Szyperski", "Scott Meyers", "Maurice J. Bach"],
+        "bonne": "Andrew S. Tanenbaum (AST)",
+        "explication": "Créateur de MINIX et auteur de 'Modern Operating Systems' (MOS).",
+        "pdf": PDF_B3, "page": 2, "crop": (0.0, 0.33, 1.0, 0.67)
+    },
+    {
+        "theme": "Biblio Part 3",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Scott Meyers", "Bruce Eckel", "Clemens Szyperski", "Eric S. Raymond"],
+        "bonne": "Scott Meyers",
+        "explication": "Auteur de 'Effective C++' et 'More Effective C++' (Programming in the Future tense).",
+        "pdf": PDF_B3, "page": 2, "crop": (0.0, 0.66, 1.0, 1.0)
+    },
+    {
+        "theme": "Biblio Part 3",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Robert C. Martin (Uncle Bob)", "Donald A. Norman", "Eric S. Raymond", "Grady Booch"],
+        "bonne": "Robert C. Martin (Uncle Bob)",
+        "explication": "Auteur de 'Clean Code', 'The Clean Coder' et des principes SOLID.",
+        "pdf": PDF_B3, "page": 14, "crop": (0.0, 0.0, 1.0, 0.34)
+    },
+    {
+        "theme": "Biblio Part 3",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Donald A. Norman", "Robert C. Martin", "Eric S. Raymond", "Andrew S. Tanenbaum"],
+        "bonne": "Donald A. Norman",
+        "explication": "Auteur de 'The Design of Everyday Things' (Norman Doors, ergonomie).",
+        "pdf": PDF_B3, "page": 14, "crop": (0.0, 0.33, 1.0, 0.67)
+    },
+    {
+        "theme": "Biblio Part 3",
+        "titre": "Portraits",
+        "question": "Qui est-ce ?",
+        "reponses": ["Eric S. Raymond (ESR)", "Donald A. Norman", "Linus Torvalds", "Robert C. Martin"],
+        "bonne": "Eric S. Raymond (ESR)",
+        "explication": "Auteur de 'The Cathedral and the Bazaar' (1999).",
+        "pdf": PDF_B3, "page": 14, "crop": (0.0, 0.66, 1.0, 1.0)
     },
     {
         "theme": "Biblio Part 3",
@@ -2483,6 +2531,7 @@ QUESTIONS_BIBLIO_3 = [
 
 QUESTIONS = QUESTIONS_OBJECTIFS + QUESTIONS_BIBLIO_1 + QUESTIONS_BIBLIO_2 + QUESTIONS_BIBLIO_3
 
+
 class QCMApp:
     def __init__(self, root):
         self.root = root
@@ -2619,13 +2668,19 @@ class QCMApp:
         self.erreurs = []
         self.afficher_question()
 
-    def charger_image_pdf(self, pdf_name, page_num):
+    def charger_image_pdf(self, pdf_name, page_num, crop=None):
         if not PDF_SUPPORT or not os.path.exists(pdf_name):
             return None
         try:
             doc = fitz.open(pdf_name)
             page = doc.load_page(page_num)
-            pix = page.get_pixmap(dpi=110)
+            rect = page.rect
+            if crop:
+                x0, y0, x1, y1 = crop
+                clip = fitz.Rect(rect.width * x0, rect.height * y0, rect.width * x1, rect.height * y1)
+                pix = page.get_pixmap(dpi=150, clip=clip)
+            else:
+                pix = page.get_pixmap(dpi=110)
             img = Image.frombytes("RGB", [pix.width, pix.height], pix.samples)
             img.thumbnail((560, 310), Image.Resampling.LANCZOS)
             doc.close()
@@ -2668,7 +2723,7 @@ class QCMApp:
 
         # Image si présente
         if "pdf" in q:
-            self.photo_ref = self.charger_image_pdf(q["pdf"], q["page"])
+            self.photo_ref = self.charger_image_pdf(q["pdf"], q["page"], q.get("crop"))
             if self.photo_ref:
                 lbl_img = tk.Label(body, image=self.photo_ref, bg="#333333", bd=2, relief="flat")
                 lbl_img.pack(pady=8)
@@ -2725,33 +2780,100 @@ class QCMApp:
         self.index += 1
         self.afficher_question()
 
+    def rejouer_erreurs(self):
+        if not self.erreurs:
+            return
+        pool = [q for q, _ in self.erreurs]
+        random.shuffle(pool)
+        self.questions_session = pool
+        self.index = 0
+        self.score = 0
+        self.erreurs = []
+        self.afficher_question()
+
     def afficher_resultat(self):
         self.clear_window()
         total = len(self.questions_session)
         pct = (self.score / total) * 100
+        nb_erreurs = len(self.erreurs)
 
-        frame = tk.Frame(self.root, bg=self.bg_main, pady=40, padx=30)
+        frame = tk.Frame(self.root, bg=self.bg_main, pady=25, padx=30)
         frame.pack(fill="both", expand=True)
 
-        tk.Label(frame, text="Résultat Final", font=("Helvetica", 22, "bold"), bg=self.bg_main, fg=self.fg_text).pack(pady=10)
-        tk.Label(frame, text=f"{self.score} / {total}  ({pct:.1f}%)", font=("Helvetica", 26, "bold"), bg=self.bg_main, fg="#38bdf8").pack(pady=10)
+        tk.Label(frame, text="Résultat Final", font=("Helvetica", 22, "bold"), bg=self.bg_main, fg=self.fg_text).pack(pady=(0, 5))
+        tk.Label(
+            frame,
+            text=f"{self.score} / {total}  ({pct:.1f}%)  —  {nb_erreurs} erreur{'s' if nb_erreurs > 1 else ''}",
+            font=("Helvetica", 20, "bold"), bg=self.bg_main,
+            fg="#4ade80" if nb_erreurs == 0 else "#38bdf8"
+        ).pack(pady=(0, 15))
 
         if self.erreurs:
-            tk.Label(frame, text="Questions à revoir :", font=("Helvetica", 13, "bold"), bg=self.bg_main, fg=self.fg_text).pack(anchor="w", pady=(15, 5))
-            txt = tk.Text(frame, height=14, font=("Helvetica", 10), wrap="word", bg=self.bg_header, fg=self.fg_text, relief="flat", padx=10, pady=10)
-            txt.pack(fill="both", expand=True)
-            for q, rep in self.erreurs:
-                txt.insert("end", f"❓ {q['question']}\n")
-                txt.insert("end", f"   Votre réponse : {rep}\n")
-                txt.insert("end", f"   Bonne réponse : {q['bonne']}\n")
-                txt.insert("end", f"   💡 {q['explication']}\n\n")
+            tk.Label(
+                frame,
+                text=f"Récapitulatif de toutes vos erreurs ({nb_erreurs}) :",
+                font=("Helvetica", 13, "bold"), bg=self.bg_main, fg="#f87171"
+            ).pack(anchor="w", pady=(5, 8))
+
+            # Zone scrollable pour parcourir toutes les erreurs confortablement
+            container = tk.Frame(frame, bg=self.bg_main)
+            container.pack(fill="both", expand=True)
+
+            scrollbar = tk.Scrollbar(container, orient="vertical")
+            scrollbar.pack(side="right", fill="y")
+
+            txt = tk.Text(
+                container, font=("Helvetica", 11), wrap="word",
+                bg=self.bg_header, fg=self.fg_text, relief="flat",
+                padx=15, pady=12, yscrollcommand=scrollbar.set
+            )
+            txt.pack(side="left", fill="both", expand=True)
+            scrollbar.config(command=txt.yview)
+
+            # Styles colorés pour la lisibilité
+            txt.tag_configure("theme", foreground="#38bdf8", font=("Helvetica", 10, "bold"))
+            txt.tag_configure("question", foreground="#ffffff", font=("Helvetica", 12, "bold"))
+            txt.tag_configure("mauvaise", foreground="#f87171", font=("Helvetica", 11))
+            txt.tag_configure("bonne", foreground="#4ade80", font=("Helvetica", 11, "bold"))
+            txt.tag_configure("explication", foreground="#d4d4d4", font=("Helvetica", 10, "italic"))
+            txt.tag_configure("sep", foreground="#333333")
+
+            for idx, (q, rep) in enumerate(self.erreurs, 1):
+                sous_titre = f" — {q['titre']}" if "titre" in q else ""
+                txt.insert("end", f"Erreur {idx}/{nb_erreurs}  |  {q['theme']}{sous_titre}\n", "theme")
+                txt.insert("end", f"❓ {q['question']}\n", "question")
+                if "pdf" in q:
+                    txt.insert("end", f"   🖼️ Source : {q['pdf']} (slide {q['page'] + 1})\n", "explication")
+                txt.insert("end", f"   ❌ Votre réponse : {rep}\n", "mauvaise")
+                txt.insert("end", f"   ✅ Bonne réponse : {q['bonne']}\n", "bonne")
+                txt.insert("end", f"   💡 {q['explication']}\n", "explication")
+                txt.insert("end", "─" * 75 + "\n\n", "sep")
+
             txt.config(state="disabled")
+        else:
+            tk.Label(
+                frame,
+                text="🎉 Parfait ! Vous n'avez fait aucune erreur sur cette session.",
+                font=("Helvetica", 14, "bold"), bg=self.bg_main, fg="#4ade80"
+            ).pack(expand=True)
+
+        # Boutons d'action en bas
+        btn_bar = tk.Frame(frame, bg=self.bg_main)
+        btn_bar.pack(pady=18)
+
+        if self.erreurs:
+            btn_retry = self.creer_bouton(
+                btn_bar, text=f"Rejouer mes {nb_erreurs} erreur{'s' if nb_erreurs > 1 else ''}",
+                command=self.rejouer_erreurs,
+                bg="#7f1d1d", font=("Helvetica", 12, "bold"), padx=20, pady=10
+            )
+            btn_retry.pack(side="left", padx=10)
 
         btn_menu = self.creer_bouton(
-            frame, text="Retour au menu", command=self.afficher_menu,
+            btn_bar, text="Retour au menu", command=self.afficher_menu,
             bg=self.accent, font=("Helvetica", 12, "bold"), padx=20, pady=10
         )
-        btn_menu.pack(pady=20)
+        btn_menu.pack(side="left", padx=10)
 
 
 if __name__ == "__main__":
